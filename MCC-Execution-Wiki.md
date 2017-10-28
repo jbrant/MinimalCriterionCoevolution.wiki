@@ -1,4 +1,4 @@
-# Running MCC Experiments
+## Running MCC Experiments
 The driver project for MCC experiments is titled "MCC_Executor". This is the executable contained within the "MCC Binaries.zip" file. For a description of each execution parameter, refer to [MCC Parameters](#mcc-parameters). To run MCC experiments, invoke MCC_Executor.exe in the following manner:
 
 ```
@@ -15,7 +15,7 @@ ExperimentNames="MCC Control, MCC Speciation" \
 IsDistributedExecution=false
 ```
 
-# MCC Parameters
+## MCC Parameters
 The below table enumerates all MCC experiment parameters and their function/purpose.
 
 | Parameter | Description |
