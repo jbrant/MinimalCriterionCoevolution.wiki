@@ -23,7 +23,7 @@ The below table enumerates all MCC experiment parameters and their function/purp
 | ExperimentSource              | Source for the experiment configuration (file by default, but can also configure from RDBMS). |
 | NumRuns                       | Number of runs of MCC to execute. |
 | StartFromRun                  | Run number at which to begin execution. This is useful when running multiple runs of the same MCC experiment in parallel. |
-| GeneratePopulation            | True/False - indicates whether to generate initial population of agents (default) or to read their genomes from a file. |
+| GeneratePopulation            | True/False - controls whether to generate maze population or read from seed maze genome file. Currently, generating random seed maze genomes is not supported (it's on my TODO list and would be a fairly trivial addition), so this should always be set to false. |
 | SeedPopulationDirectory       | Directory containing seed agent genomes. This must be specified if GeneratePopulation is set to 'true'. |
 | ExperimentConfigDirectory     | Directory containing experiment configuration files (these are the XML files under /MCC_Executor/MazeNavigation/ExperimentConfigurations). This must be specified if ExperimentSource is set to "file" (default). |
 | OutputFileDirectory           | The directory in which to persist experiment CSV output files containing experiment results. |
